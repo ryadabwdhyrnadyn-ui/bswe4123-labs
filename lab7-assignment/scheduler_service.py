@@ -69,6 +69,14 @@ async def request_validation_handler(request: Request, exc: RequestValidationErr
     )
 
 
+@app.get("/health/live")
+def health_live():
+    return {"status": "ok"}
+
+@app.get("/health/ready")
+def health_ready():
+    return {"status": "ready"}
+
 @app.get("/rooms")
 async def get_rooms(request: Request):
     request_id = request.state.request_id

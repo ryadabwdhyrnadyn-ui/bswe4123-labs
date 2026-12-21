@@ -54,6 +54,14 @@ def _overlaps(a_start: float, a_end: float, b_start: float, b_end: float) -> boo
     return a_start < b_end and b_start < a_end
 
 
+@app.get("/health/live")
+def health_live():
+    return {"status": "ok"}
+
+@app.get("/health/ready")
+def health_ready():
+    return {"status": "ready"}
+
 @app.get("/rooms")
 async def list_rooms(request: Request):
     request_id = request.state.request_id
