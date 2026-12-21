@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+.git/
+.env
+*.log
+*.csv
+outbox*.txt
+timetable*.json
+*_seen_ids.json
+metrics_*.json
